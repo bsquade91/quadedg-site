@@ -824,8 +824,8 @@
           <p class="font-mono text-xs text-stone mt-1">St. Louis, Missouri &bull; quadedg.com</p>
         </div>
         <div class="flex flex-wrap items-center gap-6 font-mono text-xs uppercase tracking-[0.12em] text-stone">
-          <a href="mailto:bquade@quadedg.com" class="hover:text-slate transition-colors">bquade@quadedg.com</a>
-          <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="hover:text-slate transition-colors">LinkedIn &nearr;</a>
+          <a href="mailto:ben@quadedg.com" class="hover:text-slate transition-colors">ben@quadedg.com</a>
+          <a href="https://www.linkedin.com/in/benjaminquade" target="_blank" rel="noopener noreferrer" class="hover:text-slate transition-colors">LinkedIn &nearr;</a>
           <a href="#top" class="hover:text-slate transition-colors">Back to Top &uarr;</a>
         </div>
       </div>
@@ -952,7 +952,7 @@
       if (composeBtn) {
         composeBtn.addEventListener('click', () => {
           const { subject, body } = buildInquiryPayload();
-          const mailtoUrl = `mailto:bquade@quadedg.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+          const mailtoUrl = `mailto:ben@quadedg.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
           window.location.href = mailtoUrl;
         });
       }
@@ -960,7 +960,7 @@
       if (copyBtn && copyToast) {
         copyBtn.addEventListener('click', () => {
           const { subject, body } = buildInquiryPayload();
-          const fullText = `To: bquade@quadedg.com\nSubject: ${subject}\n\n${body}`;
+          const fullText = `To: ben@quadedg.com\nSubject: ${subject}\n\n${body}`;
 
           // Reliable clipboard copy compatible with iframe environments
           const textarea = document.createElement('textarea');
